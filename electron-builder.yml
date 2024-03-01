@@ -85,5 +85,4 @@ directories:
   buildResources: 'assets'
   output: 'dist'
 
-publish: {provider: github, releaseType: draft, vPrefixedTagName: true}
         
