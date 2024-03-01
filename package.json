@@ -20,14 +20,6 @@
     "rebuild-lin": "$(npm bin)/electron-rebuild",
     "rebuild-mac": "electron-rebuild"
   },
-  "publish": [
-      {
-          "provider": "github",
-          "releaseType": "release",
-          "owner": "ParkerDeveloper",
-          "repo": "elican-testing"
-      }
-  ],
   "lint-staged": {
     "*.css": [
       "stylelint --fix"
@@ -42,8 +34,10 @@
   },
   "publish": [
     {
-      "provider": "generic",
-      "url": ""
+        "provider": "github",
+        "releaseType": "release",
+        "owner": "ParkerDeveloper",
+        "repo": "elican-testing"
     }
   ],
   "devDependencies": {
