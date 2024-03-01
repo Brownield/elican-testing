@@ -20,6 +20,12 @@
     "rebuild-lin": "$(npm bin)/electron-rebuild",
     "rebuild-mac": "electron-rebuild"
   },
+  "publish": [
+    {
+      "provider": "generic",
+      "url": ""
+    }
+  ],
   "lint-staged": {
     "*.css": [
       "stylelint --fix"
