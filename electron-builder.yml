@@ -4,7 +4,7 @@ artifactName: 'ElicianSetup-${version}.${ext}'
 
 copyright: 'Copyright © 2023 Elician.ru'
 
-nodeGypRebuild: true
+nodeGypRebuild: false
 
 asar: true
 
