@@ -12,14 +12,20 @@
     "electron": "wait-on http://localhost:3000 && electron .",
     "electron-dev": "concurrently \"npm run dev\" \"npm run electron\"",
     "preelectron-pack": "npm run build",
-    "electron-pack": "electron-builder --publish always",
+    "electron-pack": "electron-builder --publish never",
     "prerelease": "npm run build",
     "lint": "eslint . --ext ts --ext tsx --ext js",
-    "release": "electron-builder --publish always",
+    "release": "electron-builder --publish never",
     "rebuild-win": ".\\node_modules\\.bin\\electron-rebuild.cmd",
     "rebuild-lin": "$(npm bin)/electron-rebuild",
     "rebuild-mac": "electron-rebuild"
   },
+  "publish": [
+    {
+      "provider": "generic",
+      "url": ""
+    }
+  ],
   "lint-staged": {
     "*.css": [
       "stylelint --fix"
@@ -32,6 +38,12 @@
       "eslint --no-error-on-unmatched-pattern --fix"
     ]
   },
+  "publish": [
+    {
+      "provider": "generic",
+      "url": ""
+    }
+  ],
   "devDependencies": {
     "@electron/rebuild": "^3.3.0",
     "@siberiacancode/eslint": "^1.1.0",
