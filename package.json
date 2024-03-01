@@ -20,8 +20,7 @@
     "rebuild-lin": "$(npm bin)/electron-rebuild",
     "rebuild-mac": "electron-rebuild"
   },
- "build": {
-    "publish": [
+  "publish": [
       {
           "provider": "github",
           "releaseType": "release",
@@ -29,7 +28,6 @@
           "repo": "elican-testing"
       }
   ],
- },
   "lint-staged": {
     "*.css": [
       "stylelint --fix"
