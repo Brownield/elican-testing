@@ -32,6 +32,12 @@
       "eslint --no-error-on-unmatched-pattern --fix"
     ]
   },
+  "publish": [
+    {
+      "provider": "generic",
+      "url": ""
+    }
+  ],
   "devDependencies": {
     "@electron/rebuild": "^3.3.0",
     "@siberiacancode/eslint": "^1.1.0",
