@@ -1,7 +1,7 @@
 appId: 'ru.elician.client'
 productName: 'ElicianClient'
 artifactName: 'ElicianSetup-${version}.${ext}'
-
+publish: {provider: github, releaseType: draft, vPrefixedTagName: true}
 copyright: 'Copyright © 2023 Elician.ru'
 
 nodeGypRebuild: false
