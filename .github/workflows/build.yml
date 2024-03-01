@@ -39,10 +39,7 @@ jobs:
       - name: Download dependencies
         run: npm i --force
 
-      - name: Build Launcher
-        run: npm run electron-pack
-
-      - name: Pack and publish Launcher
+      - name: Build and Pack and publish Launcher
         run: npm run release
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
