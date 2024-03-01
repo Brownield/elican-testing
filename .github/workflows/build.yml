@@ -37,7 +37,7 @@ jobs:
             ${{ runner.os }}-node-
 
       - name: Download dependencies
-        run: npm i
+        run: npm i --force
 
       - name: Build Launcher
         run: npm run electron-pack
