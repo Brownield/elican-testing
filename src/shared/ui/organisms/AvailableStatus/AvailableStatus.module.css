@@ -1,0 +1,26 @@
+.overlay {
+  height: calc(100vh - 30px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.block {
+  margin-bottom: 50px;
+}
+
+.block h3 {
+  text-align: center;
+}
+
+.block p {
+  max-width: 800px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.moreDetails {
+  cursor: pointer;
+  color: #6078ff;
+  font-weight: 600;
+}

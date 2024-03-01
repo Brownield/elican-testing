@@ -1,0 +1,76 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 100;
+  perspective: 500px;
+  perspective-origin: 50% 50%;
+}
+
+.block {
+  max-height: 100%;
+  max-width: 100%;
+  position: absolute;
+  top: calc(50% - 200px);
+  background-color: #272C2F;
+  border-radius: 12px;
+  padding: 20px;
+  z-index: 1;
+  margin-bottom: 150px;
+}
+
+.closeIcon {
+  right: -10px;
+  border-radius: 50%;
+  background-color: #2e3438;
+  border: 1px solid #343a3f;
+  top: -10px;
+  padding: 12px;
+  position: absolute;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.closeIcon svg {
+  fill: var(--color-red);
+  width: 14px;
+  height: 14px;
+  transition: .1s transform;
+}
+
+.closeIcon:active {
+  transform: scale(0.95);
+}
+
+.closeIcon:hover svg {
+  transform: rotate(90deg);
+}
+
+.block h2 {
+  margin-bottom: 10px;
+}
+
+.error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+  margin-top: 55px;
+}
+
+.error h3 {
+  margin-bottom: 5px;
+  color: #fc8c92;
+}
+
+.error p {
+  text-align: center;
+  max-width: 70%;
+}

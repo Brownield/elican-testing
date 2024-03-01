@@ -1,0 +1,82 @@
+.smiles {
+  display: flex;
+  justify-content: space-around;
+  flex-flow: row nowrap;
+  margin: 20px 0;
+}
+
+.smiles svg {
+  color: #c8cbd0;
+  height: 110px;
+  width: 110px;
+  transition: .2s all;
+}
+
+.joyful, .neutral, .sad {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.selected {
+}
+
+.selected svg {
+  transform: scale(1.1);
+}
+
+.joyful.selected svg {
+  color: #01B050;
+}
+
+.neutral.selected svg {
+  color: #FF9F40;
+}
+
+.sad.selected svg {
+  color: #f5222d;
+}
+
+.checkboxes {
+  margin-top: 10px;
+}
+
+.checkboxes > div {
+  padding-bottom: 10px;
+}
+
+.areaWrapper {
+  margin-top: 10px;
+}
+
+.area {
+  resize: none;
+}
+
+.buttonWrapper {
+  display: flex;
+}
+
+.button {
+  height: 35px !important;
+  border-radius: 12px !important;
+  margin-left: auto;
+}
+
+.success svg {
+  fill: #32c264;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 15px;
+}
+
+.success {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+}
+
+.success h3 {
+  margin-bottom: 10px;
+}

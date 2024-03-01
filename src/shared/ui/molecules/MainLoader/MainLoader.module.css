@@ -1,0 +1,36 @@
+.overlay {
+  background-color: #23272A;
+  background-image: url(../../assets/images/pattern-center-light.png);
+  background-size: 100%;
+  background-position: center top;
+  background-repeat: no-repeat repeat;
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.block {
+  position: relative;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.block svg:first-child {
+  filter: blur(12px);
+  opacity: .25;
+}
+
+.block svg {
+  position: absolute;
+  height: 100px;
+  width: 100px;
+}

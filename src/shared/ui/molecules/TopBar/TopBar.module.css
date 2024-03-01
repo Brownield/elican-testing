@@ -1,0 +1,70 @@
+#headerContent {
+  -webkit-app-region: drag;
+  flex: 1 0 calc(100% - 190px);
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.header {
+  height: 30px;
+  background-color: #272C2F;
+  display: flex;
+  z-index: 2;
+  position: relative;
+}
+
+.icon {
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon svg {
+  height: 17px;
+  width: 17px;
+}
+
+.actions {
+  height: 30px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.actions > div {
+  width: 45px;
+  height: 30px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.actions > div svg {
+  width: 12px;
+  height: 12px;
+  fill: #ABABAB;
+}
+
+.actions > div svg path {
+  stroke: #ABABAB;
+}
+
+.close:hover svg {
+  fill: #fff;
+}
+
+.close:hover {
+  cursor: pointer;
+  background-color: #E81123;
+}
+
+.expand:hover, .console:hover, .hide:hover {
+  cursor: pointer;
+  background-color: #2E3438;
+}
+
+.console svg {
+  fill: #000 !important;
+}

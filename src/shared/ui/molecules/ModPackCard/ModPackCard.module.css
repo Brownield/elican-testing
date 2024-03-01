@@ -1,0 +1,37 @@
+.card {
+  padding: 10px;
+  height: 100%;
+}
+
+.infoBlock {
+  align-items: center;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.type {
+  font-size: 14px;
+}
+
+.servers {
+  margin-top: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.server {
+  margin-right: 5px;
+  border-radius: 12px;
+  padding: 7px 12px 7px 7px;
+  display: flex;
+  flex-flow: row nowrap;
+  background-color: #2e3438;
+    border: 1px solid #343a3f;
+}
+
+.server p {
+  font-size: 13px;
+  font-weight: 600;
+}

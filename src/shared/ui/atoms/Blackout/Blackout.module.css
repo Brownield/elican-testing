@@ -1,0 +1,9 @@
+.blackout {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 0;
+    background-color: rgba(0,0,5,.4);
+    cursor: pointer;
+    user-select: none;
+}

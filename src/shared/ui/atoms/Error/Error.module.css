@@ -1,0 +1,27 @@
+.error {
+    height: calc(100vh - 30px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.block {
+    width: 700px;
+    height: 400px;
+    backdrop-filter: blur(30px);
+    border-radius: 8px;
+    flex-flow: column nowrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.block h2 {
+    margin-bottom: 10px;
+}
+
+.block p {
+    max-width: 450px;
+    text-align: center;
+}

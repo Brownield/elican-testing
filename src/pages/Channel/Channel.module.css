@@ -1,0 +1,109 @@
+.overlay {
+  width: calc(100% - 300px);
+  height: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+}
+
+.overlay header {
+  align-items: center;
+  padding: 0 10px;
+  height: 50px;
+  display: flex;
+  flex-flow: row nowrap;
+  border-bottom: 1px solid #f5f5f6;
+  box-shadow: 0 10px 40px 10px rgba(50, 50, 80, .03);
+}
+
+.overlay main {
+  position: relative;
+  background-color: #f0f2f5;
+  padding: 10px;
+  height: calc(100% - 112px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-flow: column-reverse nowrap;
+  background-image: url(https://cdn.elician.ru/shared/web/confetti.png);
+  background-size: cover;
+  padding-bottom: 20px !important;
+}
+
+.overlay footer {
+  border-top: 1px solid #f5f5f6;
+  padding: 0 10px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  height: 60px;
+  box-shadow: 0 10px 40px 10px rgba(50, 50, 80, .03);
+}
+
+.input {
+  flex: 1 0 auto;
+}
+
+.send {
+  transform: none !important;
+  cursor: pointer;
+  width: 38px;
+  aspect-ratio: 1/1;
+  margin-left: 10px;
+  border-radius: 12px;
+  background-color: #33C767;
+}
+
+.send:disabled {
+  cursor: not-allowed;
+  opacity: .7;
+}
+
+.send svg {
+  width: 22px;
+  color: #fffffe;
+}
+
+.form {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 100%;
+}
+
+.avatar {
+  margin-right: 10px;
+  image-rendering: pixelated;
+  background-color: #f0f0f1;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 50%;
+  height: 35px;
+  aspect-ratio: 1/1;
+}
+
+.status {
+  font-size: 13px;
+}
+
+.typing {
+  width: 100%;
+  position: absolute;
+  bottom: 3px;
+  left: 10px;
+  font-size: 12px;
+}
+
+.typing p:after {
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: bottom;
+  -webkit-animation: ellipsis steps(4,end) 900ms infinite;
+  animation: ellipsis steps(4,end) 900ms infinite;
+  content: "\2026";
+  width: 0;
+}
+
+@keyframes ellipsis {
+  to {
+    width: 1.25em;
+  }
+}

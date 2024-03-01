@@ -1,0 +1,171 @@
+.overlay {
+  padding: 15px;
+}
+
+.title {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.title > div {
+  margin-left: 10px;
+}
+
+.content {
+  margin-bottom: 15px;
+}
+
+.content > p {
+  line-height: 23px;
+  max-width: 100%;
+  width: 500px;
+  margin-bottom: 15px;
+}
+
+.desc {
+  margin: 15px 15px 0 15px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.skinBlock {
+  border-radius: 12px;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  height: 280px;
+  width: 280px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.skinBlock hr {
+  width: 3px;
+  border-radius: 2px;
+  height: 20px;
+  background-color: #33C767;
+  border: none;
+  margin: 0 15px;
+}
+
+.skinBlock img {
+  width: 110px;
+  image-rendering: pixelated;
+}
+
+.skinUpload {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.uploadBlock {
+  flex: 1 0 auto;
+  display: flex;
+  flex-flow: column nowrap;
+  margin-right: 15px;
+}
+
+.dropzone {
+  position: relative;
+  flex: 1 0 auto;
+}
+
+.format {
+  display: inline-flex;
+  flex-flow: row nowrap;
+  padding: 3px;
+  background-color: #2e3438;
+  position: absolute;
+  border-radius: 12px;
+  top: 10px;
+  left: 10px;
+  transition: .2s all;
+}
+
+.card {
+  text-align: center;
+  width: 70px;
+  border-radius: 12px;
+  padding: 5px 12px;
+  transition: background-color .05s;
+}
+
+.card.active, .card:hover {
+  background-color: #343a3f;
+  font-weight: 600;
+  color: #fffffe;
+  cursor: pointer;
+}
+
+.card:active {
+  transform: scale(0.97);
+}
+
+.card:last-child {
+  margin-left: 3px;
+}
+
+.miniDesc {
+  margin: 10px 0;
+}
+
+.miniTitle {
+  margin-top: 10px;
+}
+
+.button {
+  width: 150px;
+}
+
+.buttonWrapper {
+  margin-top: 10px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.wrapperResult {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  height: 40px;
+  margin-left: 15px;
+}
+
+.success, .error {
+  margin-top: 15px;
+  padding: 10px 17px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.success {
+  color: #a0d911;
+  background-color: #a0d91115;
+  border: 1px solid #a0d91130;
+}
+
+.error {
+  color: #f5222d;
+  background-color: #f5222d15;
+  border: 1px solid #f5222d30;
+}
+
+.descTitle {
+  line-height: 23px;
+  max-width: 100%;
+  width: 500px;
+  margin-bottom: 15px;
+}
+
+.buyCloak {
+  border-radius: 12px;
+}
+
+.delete {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+}

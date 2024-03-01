@@ -1,0 +1,94 @@
+appId: 'ru.elician.client'
+productName: 'ElicianClient'
+artifactName: 'ElicianSetup-${version}.${ext}'
+
+copyright: 'Copyright © 2023 Elician.ru'
+
+nodeGypRebuild: true
+
+asar: true
+
+extraFiles:
+  - from: "electron/sdk/lib/x86_64"
+    to: "."
+    filter: "*.dll"
+  - from: "electron/sdk/lib/aarch64"
+    to: "."
+    filter: "*.dylib"
+
+asarUnpack:
+  - '*.node'
+
+
+afterPack: './electron/afterPack.js'
+
+compression: 'normal'
+
+files:
+  - '!{dist,.gitignore,.idea,.git,.vscode,docs,dev-app-update.yml,.nvmrc,.eslintrc.json}'
+  - 'electron/**/*'
+  - 'buildReact'
+  - 'build'
+  - '!electron/sdk'
+
+icon: electron/assets/logo@6x.png
+
+extraMetadata:
+  main: electron/main.js
+
+protocols:
+  name: elician
+  schemes:
+    - elician
+
+# Windows Configuration
+win:
+  requestedExecutionLevel: "highestAvailable"
+  target:
+    - target: 'nsis'
+      arch: 'x64'
+
+# Windows Installer Configuration
+nsis:
+  oneClick: false
+  perMachine: true
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  include: installer.nsh
+
+# macOS Configuration
+mac:
+  target:
+    - target: 'zip'
+      arch:
+        - 'arm64'
+        - 'x64'
+    - target: 'dmg'
+      arch:
+        - 'arm64'
+        - 'x64'
+  artifactName: '${productName}-setup-${version}-${arch}.${ext}'
+  category: 'public.app-category.games'
+
+# Linux Configuration
+linux:
+  target:
+    - target: 'AppImage'
+      arch: 'x64'
+  maintainer: 'Elician'
+  vendor: 'Elician'
+  synopsis: 'Elician Client - game with love'
+  description: 'Elician Client for game on project'
+  category: 'Game'
+
+directories:
+  buildResources: 'assets'
+  output: 'dist'
+
+publish": 
+  provider: 'github'
+  releaseType: 'release'
+  owner: 'ParkerDeveloper'
+  repo: 'mix-launcher'
+            
+        

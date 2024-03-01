@@ -1,0 +1,46 @@
+.area {
+    max-width: 100%;
+    width: 100%;
+    resize: vertical;
+    background-color: transparent;
+
+    border: none;
+    padding: 8px 12px;
+    line-height: 24px;
+    font-size: 16px;
+}
+
+.overlay {
+    overflow: hidden;
+    border-radius: 12px;
+    border: var(--input-border);
+    color: var(--input-color);
+    background-color: #f9f9fa;
+}
+
+.wrapper {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.error {
+    font-size: 13px;
+    margin-left: 4px;
+    color: var(--color-red);
+}
+
+.tooltip {
+    margin-top: 5px;
+    font-size: 12px;
+    margin-left: 7px;
+    color: var(--color-light-text);
+}
+
+.loader {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--input-loader-overlay);
+}

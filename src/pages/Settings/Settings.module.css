@@ -1,0 +1,21 @@
+.overlay {
+  padding: 15px;
+}
+
+.desc {
+  margin-top: 10px;
+}
+
+.info {
+  max-width: 300px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.info svg {
+  width: 9px;
+  margin-left: 4px;
+  height: 9px;
+  fill: #818c99;
+}

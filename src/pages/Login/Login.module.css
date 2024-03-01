@@ -1,0 +1,60 @@
+.overlay {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #23272A;
+  background-image: url(../../shared/ui/assets/images/pattern-center-light.png);
+  background-size: 100%;
+  padding: 30px;
+
+  animation: back 45s linear infinite alternate;
+}
+
+.container {
+  padding: 35px;
+  width: 450px;
+  border-radius: 8px;
+  background-color: #272C2F;
+}
+
+.title {
+  font-size: 1.9em;
+}
+
+.login {
+  color: #33c767;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 0;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.desc {
+  font-size: 18px;
+  line-height: 25px;
+  margin: 10px 0 20px;
+}
+
+.button {
+  box-shadow: none !important;
+}
+
+.button svg {
+  height: 14px;
+  width: 14px;
+  margin-bottom: 3px;
+}
+
+@keyframes back {
+  from {
+    background-position: 25vh 0;
+  }
+  to {
+    background-position: 0 25vh;
+  }
+}

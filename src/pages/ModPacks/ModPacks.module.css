@@ -1,0 +1,43 @@
+.container {
+  height: 100%;
+  padding: 15px;
+
+  background-color: #23272A;
+  background-image: url(https://cdn.elician.ru/shared/web/confetti.png);
+  background-size: 100%;
+
+  animation: back 45s linear infinite alternate;
+}
+
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-column-gap: 10px;
+}
+
+.title {
+  margin-bottom: 10px;
+}
+
+.mod_pack {
+  border-radius: 15px;
+  background-color: #262B2E;
+  margin-bottom: 10px;
+  display: inline-flex;
+  flex-flow: column nowrap;
+  transition: .1s all;
+  cursor: pointer;
+}
+
+.mod_pack:active {
+  transform: scale(0.95) !important;
+}
+
+@keyframes back {
+  from {
+    background-position: 25vh 0;
+  }
+  to {
+    background-position: 0 25vh;
+  }
+}

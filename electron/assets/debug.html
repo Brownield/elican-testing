@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Debug mode</title>
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline';" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    #debug {
+      max-width: 100%;
+      max-height: calc(100vh - 30px);
+      overflow-x: hidden;
+      overflow-y: auto;
+      padding: 10px;
+      display: flex;
+      flex-flow: column-reverse nowrap;
+    }
+
+    #debug p {
+      margin-top: 3px;
+      display: flex;
+      font-family: Consolas, sans-serif !important;
+    }
+  </style>
+</head>
+<body>
+
+<div id="debug">
+
+</div>
+
+<script src="./debug.js"></script>
+
+</body>
+</html>

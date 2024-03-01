@@ -1,0 +1,38 @@
+.statusEditWrapper {
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  padding: 5px;
+  border-radius: 10px;
+  position: absolute;
+  flex-flow: column nowrap;
+  align-items: flex-start;
+  display: inline-flex;
+  margin-left: 20px;
+}
+
+.statusEditWrapper input {
+  margin-left: 4px;
+  font-size: 16px;
+  margin-top: 5px;
+  margin-bottom: 2px;
+  border: none;
+  width: 500px;
+  background-color: transparent;
+  color: var(--color-metalic);
+}
+
+.save {
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 5px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  display: inline-flex;
+  background-color: var(--color-main);
+  color: var(--button-color-main);
+}
+
+.save:hover, .save:active {
+  transform: unset;
+}

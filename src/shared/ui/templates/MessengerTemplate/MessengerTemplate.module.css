@@ -1,0 +1,78 @@
+.container {
+  height: calc(100vh - 30px);
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.channelsList {
+  border-right: 1px solid #f5f5f6;
+  padding: 10px;
+  width: 300px;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-shadow: 0 10px 40px 10px rgba(50,50,80,.03);
+}
+
+.backBlock {
+  display: flex;
+  flex-flow: row nowrap;
+  margin-bottom: 7px;
+}
+
+.back {
+  display: flex;
+  flex: 1 0 auto;
+  flex-flow: row nowrap;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background-color: #f9f9fa;
+  align-items: center;
+}
+
+.back:active, .add:active {
+  transform: scale(0.95);
+}
+
+.back svg {
+  fill: #6078ff;
+  margin-right: 5px;
+  height: 13px;
+  width: 13px;
+  transform: rotate(90deg);
+}
+
+.add {
+  cursor: pointer;
+  font-size: 23px;
+  color: #6078ff;
+  font-weight: 600;
+  background-color: #f9f9fa;
+  display: flex;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  width: 36px;
+  margin-left: 10px;
+  aspect-ratio: 1/1;
+}
+
+.countBlock {
+  margin-top: 5px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.countBlock hr {
+  height: 1px;
+  background-color: #f0f0f1;
+  width: 95%;
+}
+
+.count {
+  text-align: center;
+  font-size: 13px;
+  color: #5a6c7d;
+  margin-top: 7px;
+}

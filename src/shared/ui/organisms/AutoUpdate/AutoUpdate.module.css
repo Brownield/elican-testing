@@ -1,0 +1,19 @@
+.overlay {
+  height: calc(100vh - 30px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.text {
+  margin-top: 10px;
+  max-width: 700px;
+  line-height: 22px;
+  text-align: center;
+}

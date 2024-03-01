@@ -1,0 +1,89 @@
+.container {
+  padding: 15px;
+  height: 100%;
+  max-height: 100vh;
+  overflow: auto;
+}
+
+.optional {
+  align-items: flex-start;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  background-color: #272C2F;
+  border: 1px solid #2a2f33;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.optional h4 {
+  cursor: pointer;
+}
+
+.title {
+  margin-top: 15px;
+}
+
+.folderWrapper {
+  margin-top: 10px;
+  display: flex;
+  flex-flow: row nowrap;
+  width: 100%;
+}
+
+.folderItem {
+  padding: 7px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.folder {
+  background-color: #272C2F;
+  border: 1px solid #2a2f33;
+  width: 100%;
+  color: #6078ff;
+}
+
+.clearData {
+  margin-left: 10px;
+  background-color: #272C2F;
+  border: 1px solid #2a2f33;
+  color: #f5222d;
+  transition: .2s transform;
+}
+
+.clearData:active, .quickFolder:active {
+  transform: scale(0.95);
+}
+
+.dataSize {
+  margin-top: 5px;
+}
+
+.contextMenu {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.quickFolder {
+  width: 40px;
+  aspect-ratio: 1/1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #272C2F;
+  border: 1px solid #2a2f33;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.quickFolder svg {
+  width: 70%;
+  height: 70%;
+}
+
+.quickFolder svg * {
+  stroke: #6078ff;
+}

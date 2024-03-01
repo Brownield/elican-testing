@@ -1,0 +1,60 @@
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.line {
+  z-index: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,.15);
+  backdrop-filter: blur(5px);
+}
+
+.wrapperHeader {
+  position: relative;
+}
+
+.background {
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  background-color: #23272A;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.header h1, .header h2, .header h3 {
+  color: #fffffe;
+}
+
+.slog h1 {
+  color: #fff;
+  text-align: center;
+  font-size: 35px;
+}
+
+.slog h3 {
+  text-align: center;
+  color: #2e3438;
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.header h2 {
+  margin-top: 5px;
+  font-weight: 400;
+  color: #2e3438;
+}
+
+.header .wrapper {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}

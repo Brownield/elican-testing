@@ -1,0 +1,138 @@
+.main {
+  min-height: calc(100vh - 230px);
+  padding: 15px 15px 80px 15px;
+  position: relative;
+}
+
+.desc {
+  white-space: pre-wrap;
+  line-height: 1.3em;
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.wrapper {
+  width: calc(100% - 250px);
+  height: calc(100vh - 30px);
+  overflow-y: auto;
+  position: fixed;
+}
+
+.startButton {
+  width: 151px !important;
+  padding-right: 33px !important;
+  text-transform: uppercase;
+  border-radius: 5px;
+  color: #fffffe !important;
+}
+
+.closeButton {
+  background-color: #1982FD !important;
+}
+
+.closeButton svg {
+  width: 15px !important;
+  height: 15px !important;
+  margin-right: 10px !important;
+}
+
+.settingsButton {
+  color: #fffffe !important;
+}
+
+.startButton svg, .settingsButton svg {
+  width: 20px;
+  height: 20px;
+}
+
+.startButton svg {
+  margin-right: 5px;
+}
+
+.settingsButton svg {
+  margin-left: 0 !important;
+}
+
+.settingsButton {
+  padding: 0 !important;
+  width: 40px;
+  margin-left: 7px;
+  border-radius: 5px;
+}
+
+.developButton {
+  background-color: #FF9F40 !important;
+}
+
+.buttonWrapper {
+  display: flex;
+  flex-flow: row nowrap;
+  z-index: 2;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.back {
+  position: absolute;
+  display: flex;
+  flex-flow: row nowrap;
+  color: #EEEFF0;
+  font-weight: 600;
+  font-size: 14px;
+  align-items: center;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: .2s color;
+  top: -215px;
+  left: 0;
+  padding: 15px;
+}
+
+.back:hover {
+  color: #d1d1d3;
+}
+
+.back:hover svg {
+  fill: #d1d1d3;
+}
+
+.back svg {
+  width: 11px;
+  height: 11px;
+  transform: rotate(90deg);
+  margin-right: 5px;
+  fill: #EEEFF0;
+  transition: .2s fill;
+}
+
+.topName {
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+.stats {
+  padding: 12px 17px;
+  border-radius: 12px;
+  background-color: #2e3438;
+  border: 1px solid #343a3f;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  flex-flow: row nowrap;
+}
+
+.statCard {
+
+}
+
+.statCard h4 {
+  font-weight: 700;
+  font-size: 15px;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.statCard p {
+  font-size: 14px;
+}

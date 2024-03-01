@@ -1,0 +1,110 @@
+h1, h2 {
+  font-weight: 900;
+}
+
+a, button {
+  transition: .1s transform;
+}
+
+a,p,body {
+  color: var(--color-metalic);
+}
+
+input:not([type=checkbox]):not([type=radio]), textarea, select, ::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  font-size: var(--font-size-main);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield !important;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  color: var(--color-dark-title);
+}
+
+p,h1,h2,h3,h4,h5,h6,form {
+  transition: .2s all;
+}
+
+img, svg, textarea {
+  vertical-align: top;
+}
+
+iframe {
+  vertical-align: bottom;
+}
+
+input {
+  font-family: var(--font-main);
+}
+
+hr, button {
+  border: none;
+}
+
+@media screen and (max-width: 768px) {
+  div {
+    max-width: 100%;
+  }
+}
+
+.dangerSpan {
+  color: #f5222d;/*#cf1322*/
+}
+
+.warningSpan {
+  color: #33C767;/*#33C767*/
+}
+
+.successSpan {
+  color: #a0d911;
+}
+
+.punishment {
+  background-color: transparent;
+  color: #f5222d;
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+::-moz-selection {
+  color: #000;
+  background: var(--button-background-secondary-active);
+}
+
+::selection {
+  color: #000;
+  background: var(--button-background-secondary-active);
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E3438;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-track-piece {
+  background: #272C2F;
+  border-radius: 3px;
+}

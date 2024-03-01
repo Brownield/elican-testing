@@ -1,0 +1,23 @@
+.wrapper {
+  z-index: 1;
+  background-color: transparent;
+  position: relative;
+  cursor: pointer;
+}
+
+.wrapper:hover {
+  opacity: 1;
+}
+
+.tooltip {
+  color: var(--color-metalic);
+  font-size: 15px;
+  line-height: 22px;
+  cursor: default;
+  min-width: 200px;
+  max-width: 400px;
+  padding: 10px;
+  background-color: #fff;
+  box-shadow: var(--shadow-black);
+  border-radius: 8px !important;
+}

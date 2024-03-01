@@ -1,0 +1,73 @@
+{
+  "name": "elician-client",
+  "description": "Elician Client",
+  "version": "0.2.1",
+  "private": true,
+  "homepage": "./",
+  "main": "electron/main.js",
+  "author": "Dmitry Sidorov",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "electron": "wait-on http://localhost:3000 && electron .",
+    "electron-dev": "concurrently \"npm run dev\" \"npm run electron\"",
+    "preelectron-pack": "npm run build",
+    "electron-pack": "electron-builder --publish never",
+    "prerelease": "npm run build",
+    "lint": "eslint . --ext ts --ext tsx --ext js",
+    "release": "electron-builder --publish never",
+    "rebuild-win": ".\\node_modules\\.bin\\electron-rebuild.cmd",
+    "rebuild-lin": "$(npm bin)/electron-rebuild",
+    "rebuild-mac": "electron-rebuild"
+  },
+  "lint-staged": {
+    "*.css": [
+      "stylelint --fix"
+    ],
+    "*.js": [
+      "prettier --write"
+    ],
+    "*.ts": [
+      "prettier --write",
+      "eslint --no-error-on-unmatched-pattern --fix"
+    ]
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^3.3.0",
+    "@siberiacancode/eslint": "^1.1.0",
+    "@types/react": "^18.2.61",
+    "@types/react-dom": "^18.2.19",
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^7.3.0",
+    "electron": "25.8.0",
+    "electron-builder": "^23.1.0",
+    "vite": "^5.1.4",
+    "wait-on": "^6.0.1"
+  },
+  "dependencies": {
+    "@farfetched/core": "^0.11.4",
+    "archiver": "^5.3.1",
+    "async": "^3.2.5",
+    "bbcode-to-react": "^0.2.9",
+    "chart.js": "^4.4.0",
+    "chokidar": "^3.5.3",
+    "clsx": "^2.1.0",
+    "effector": "^23.2.0",
+    "effector-react": "^22.5.3",
+    "electron-is-dev": "^2.0.0",
+    "electron-updater": "^6.1.1",
+    "nanoid": "3",
+    "node-downloader-helper": "^2.1.7",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0",
+    "react-dropzone": "^14.2.3",
+    "react-popper-tooltip": "^4.4.2",
+    "react-router-dom": "^6.3.0",
+    "react-scripts": "5.0.1",
+    "react-spring": "^9.7.2",
+    "systeminformation": "^5.18.10",
+    "typescript": "^5.1.3",
+    "web-vitals": "^2.1.4"
+  }
+}

@@ -1,0 +1,93 @@
+.overlay {
+    position: relative;
+}
+
+.loader {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--input-loader-overlay);
+}
+
+.errorBottom {
+    color: #000;
+    font-size: 13px;
+}
+
+.wrapper {
+    border-radius: 12px;
+    border: var(--input-border);
+    color: var(--input-color);
+    background-color: #f9f9fa;
+    width: 100%;
+    font-size: 16px;
+}
+
+.wrapper > label {
+    display: flex;
+    flex-flow: row nowrap;
+}
+
+.input {
+    flex: 1 0 auto;
+    padding: 8px 12px;
+    min-width: 100px;
+    border: none;
+    background: transparent;
+    color: var(--input-color);
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.input:focus::placeholder {
+    opacity: .7;
+}
+
+.input::placeholder {
+    font-weight: 400;
+    color: var(--color-title-secondary);
+}
+
+.tooltip {
+    margin-top: 5px;
+    font-size: 12px;
+    margin-left: 7px;
+    color: var(--color-light-text);
+}
+
+.tooltip.error {
+    color: var(--color-error);
+}
+
+.wrapper.error {
+    border: var(--border-error);
+}
+
+.wrapperContent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 40px;
+}
+
+.view {
+    display: flex;
+    justify-content: center;
+    width: 45px;
+    height: 36px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.view:hover svg {
+    fill: #5a6c7d;
+}
+
+.view svg {
+    width: 23px;
+    height: 23px;
+    fill: #818c99;
+    transition: all .2s ease-in-out;
+}

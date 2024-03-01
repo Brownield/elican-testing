@@ -1,0 +1,48 @@
+
+.onlineServerStatus {
+  border-radius: 50%;
+  height: 16px;
+  width: 16px;
+  margin-right: 7px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.onlineServerStatusCircle {
+  border-radius: 50%;
+  height: 8px;
+  width: 8px;
+}
+
+.onlineServerStatus.started {
+  background-color: rgba(102, 255, 102, .1);
+}
+
+.onlineServerStatus.started > div {
+  background-color: rgba(91, 236, 91, 0.8);
+}
+
+.onlineServerStatus.offed {
+  background-color: rgba(252, 53, 73, 0.1);
+}
+
+.onlineServerStatus.offed > div {
+  background-color: rgba(252, 53, 73, 0.8);
+}
+
+.onlineServerStatus.restart {
+  background-color: rgba(255, 159, 64, 0.1);
+}
+
+.onlineServerStatus.restart > div {
+  background-color: rgba(255, 159, 64, 0.8);
+}
+
+.onlineServerStatus.staring {
+  background-color: rgba(255, 245, 104, 0.1);
+}
+
+.onlineServerStatus.staring > div {
+  background-color: rgba(241, 226, 56, 0.8);
+}

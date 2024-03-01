@@ -1,0 +1,78 @@
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Thin'), local('Proxima-Nova-Thin'),
+  url('font/ProximaNova-Thin.woff2') format('woff2'),
+  url('font/ProximaNova-Thin.woff') format('woff'),
+  url('font/ProximaNova-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: auto;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Light'), local('Proxima-Nova-Light'),
+  url('font/ProximaNova-Light.woff2') format('woff2'),
+  url('font/ProximaNova-Light.woff') format('woff'),
+  url('font/ProximaNova-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: auto;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Regular'),
+  local('Proxima-Nova-Regular'),
+  url('font/ProximaNova-Regular.woff2') format('woff2'),
+  url('font/ProximaNova-Regular.woff') format('woff'),
+  url('font/ProximaNova-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: auto;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Semibold'),
+  local('Proxima-Nova-Semibold'),
+  url('font/ProximaNova-Semibold.woff2') format('woff2'),
+  url('font/ProximaNova-Semibold.woff') format('woff'),
+  url('font/ProximaNova-Semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: auto;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Bold'), local('Proxima-Nova-Bold'),
+  url('font/ProximaNova-Bold.woff2') format('woff2'),
+  url('font/ProximaNova-Bold.woff') format('woff'),
+  url('font/ProximaNova-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: auto;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Extrabold'), local('Proxima-Nova-Extrabold'),
+  url('font/ProximaNova-Extrabld.woff2') format('woff2'),
+  url('font/ProximaNova-Extrabld.woff') format('woff'),
+  url('font/ProximaNova-Extrabld.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: auto;
+}
+
+@font-face {
+  font-family: 'Proxima Nova';
+  src: local('Proxima Nova Black'), local('Proxima-Nova-Black'),
+  url('font/ProximaNova-Black.woff2') format('woff2'),
+  url('font/ProximaNova-Black.woff') format('woff'),
+  url('font/ProximaNova-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: auto;
+}
