@@ -20,7 +20,7 @@
     "rebuild-lin": "$(npm bin)/electron-rebuild",
     "rebuild-mac": "electron-rebuild"
   },
- "build"{
+ "build": {
     "publish": [
       {
           "provider": "github",
