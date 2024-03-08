@@ -1,7 +1,7 @@
 import { useEvent } from 'effector-react';
 import { useEffect } from 'react';
 import { HashRouter } from 'react-router-dom';
-import { set_common, set_update_info } from '@/features/common/store';
+import { set_common } from '@/features/common/store';
 import { ErrorBoundary } from '@/shared/ui';
 import { Routing } from './routes';
 
