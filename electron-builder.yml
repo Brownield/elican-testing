@@ -77,8 +77,6 @@ linux:
       arch: 'x64'
     - target: 'deb'
       arch: 'x64'
-   - target: 'rpm'
-      arch: 'x64'
   maintainer: 'Elician'
   vendor: 'Elician'
   synopsis: 'Elician Client - game with love'
