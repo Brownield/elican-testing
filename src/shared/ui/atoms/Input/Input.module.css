@@ -1,14 +1,10 @@
 .overlay {
-    position: relative;
+    user-select: none;
 }
 
-.loader {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: var(--input-loader-overlay);
+.overlay.disabled {
+    opacity: .5;
+    pointer-events: none;
 }
 
 .errorBottom {
@@ -18,11 +14,15 @@
 
 .wrapper {
     border-radius: 12px;
-    border: var(--input-border);
-    color: var(--input-color);
-    background-color: #f9f9fa;
+    background-color: var(--bg-color-els);
+    border: 2px solid var(--bg-color-els-sec);
+
     width: 100%;
     font-size: 16px;
+}
+
+.wrapper.error {
+    border: 2px solid var(--color-red);
 }
 
 .wrapper > label {
@@ -36,33 +36,29 @@
     min-width: 100px;
     border: none;
     background: transparent;
-    color: var(--input-color);
+    color: #dadada;
     border-radius: 12px;
     font-weight: 600;
 }
 
 .input:focus::placeholder {
-    opacity: .7;
+    opacity: .65;
 }
 
 .input::placeholder {
-    font-weight: 400;
-    color: var(--color-title-secondary);
+    font-weight: 600 !important;
+    color: var(--input-color) !important;
 }
 
 .tooltip {
     margin-top: 5px;
     font-size: 12px;
     margin-left: 7px;
-    color: var(--color-light-text);
+    color: var(--color-light);
 }
 
 .tooltip.error {
-    color: var(--color-error);
-}
-
-.wrapper.error {
-    border: var(--border-error);
+    color: var(--color-red);
 }
 
 .wrapperContent {
@@ -81,13 +77,13 @@
     cursor: pointer;
 }
 
-.view:hover svg {
-    fill: #5a6c7d;
-}
-
 .view svg {
     width: 23px;
     height: 23px;
     fill: #818c99;
     transition: all .2s ease-in-out;
+}
+
+.view:hover svg {
+    fill: #5a6c7d;
 }

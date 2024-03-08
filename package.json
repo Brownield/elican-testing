@@ -34,21 +34,28 @@
   },
   "publish": [
     {
-        "provider": "github",
-        "releaseType": "release",
-        "owner": "ParkerDeveloper",
-        "repo": "elican-testing"
+      "provider": "github",
+      "releaseType": "release",
+      "owner": "ParkerDeveloper",
+      "repo": "elican-testing"
     }
   ],
   "devDependencies": {
     "@electron/rebuild": "^3.3.0",
     "@siberiacancode/eslint": "^1.1.0",
+    "@siberiacancode/prettier": "^1.1.0",
+    "@types/bbcode-to-react": "^0.2.3",
     "@types/react": "^18.2.61",
     "@types/react-dom": "^18.2.19",
+    "@typescript-eslint/eslint-plugin": "^7.1.0",
+    "@typescript-eslint/parser": "^7.0.0",
     "@vitejs/plugin-react": "^4.2.1",
     "concurrently": "^7.3.0",
     "electron": "25.8.0",
     "electron-builder": "^23.1.0",
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb-typescript": "^18.0.0",
+    "prettier": "^3.2.5",
     "vite": "^5.1.4",
     "wait-on": "^6.0.1"
   },

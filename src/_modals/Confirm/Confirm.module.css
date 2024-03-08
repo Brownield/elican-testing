@@ -1,0 +1,27 @@
+.overlay {
+  display: flex;
+  flex-flow: column nowrap;
+}
+
+.actions {
+  margin-top: auto;
+  display: flex;
+}
+
+.btn {
+  border-radius: 12px;
+  height: 35px;
+  margin-left: 15px;
+}
+
+.btn:first-child {
+  margin-left: auto;
+}
+
+.content {
+  margin: 15px 0;
+}
+
+.content span {
+  font-weight: 500;
+}

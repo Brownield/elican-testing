@@ -8,14 +8,23 @@
     padding: 8px 12px;
     line-height: 24px;
     font-size: 16px;
+    color: #dadada;
+}
+
+.area:focus::placeholder {
+  opacity: .65;
+}
+
+.area::placeholder {
+  font-weight: 600 !important;
+  color: var(--input-color) !important;
 }
 
 .overlay {
     overflow: hidden;
     border-radius: 12px;
-    border: var(--input-border);
-    color: var(--input-color);
-    background-color: #f9f9fa;
+    background-color: #2e3438;
+    border: 2px solid #343a3f;
 }
 
 .wrapper {
@@ -33,14 +42,10 @@
     margin-top: 5px;
     font-size: 12px;
     margin-left: 7px;
-    color: var(--color-light-text);
+    color: var(--color-light);
 }
 
-.loader {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: var(--input-loader-overlay);
+.disabled {
+    pointer-events: none;
+    opacity: .5;
 }

@@ -3,7 +3,6 @@ const { App } = require('../Providers/App/App')
 const isDev = require('electron-is-dev')
 const { Config } = require('./Config')
 const { getPlatformType } = require('../libs/getPlatformType')
-const { getPlatformArch } = require('../libs/getPlatformArch')
 const { NsisUpdater, autoUpdater } = require('electron-updater')
 const { DebugConsole } = require('../Providers/Channels/Listeners/DebugConsole')
 
@@ -29,7 +28,7 @@ class Updater extends Listener {
 
     AppUpdater.setFeedURL({
       provider: 'generic',
-      url: Config.update_server + 'dist/' + getPlatformType() + '/' + getPlatformArch()
+      url: Config.update_server
     })
 
     if (!isDev) {

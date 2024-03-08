@@ -1,53 +1,66 @@
 :root {
 
-  --font-size-main: 16px;
-  --font-main: 'Proxima Nova', sans-serif;
+    --font-size-main: 16px;
+    --font-main: 'Proxima Nova', sans-serif;
 
-  --color-background: #23272A;
-  --color-blocks: #fff;
-  --color-metalic: #acb9c9;
-  --color-light-text: #6a737d;
-  --color-dark-title: #fffffe;
-  --color-title-secondary: #33334f;
-  --shadow-main: 0 10px 40px 10px rgba(50, 50, 80, 0.03);
-  --shadow-secondary: 0 3px 10px -1px rgba(0, 0, 0, 0.1);
-  --shadow-black: 0 4px 30px rgb(0 0 0 / 11%);
+    --color-background: #23272A;
+    --color-blocks: #fff;
+    --color-metalic: #acb9c9;
+    --color-light-text: #6a737d;
+    --color-dark-title: #fffffe;
+    --color-title-secondary: #33334f;
+    --shadow-main: 0 10px 40px 10px rgba(50, 50, 80, 0.03);
+    --shadow-secondary: 0 3px 10px -1px rgba(0, 0, 0, 0.1);
+    --shadow-black: 0 4px 30px rgb(0 0 0 / 11%);
 
-  --fill-menu-item: #f6f7f8;
-  --fill-blocks: #f9f9fa;
+    --fill-menu-item: #f6f7f8;
+    --fill-blocks: #f9f9fa;
 
-  --color-main: #33C767;
-  --color-red: #fa6977;
-  --color-main-sec: #32c264;
-  --background-fill: #33C767;
-  --background-secondary-light: #e7e7ee;
+    --color-main: #33C767;
+    --color-red: #fa6977;
+    --color-main-sec: #32c264;
+    --background-fill: #33C767;
+    --background-secondary-light: #e7e7ee;
 
-  --input-color: var(--color-dark-title);
-  --input-border: 1px solid #2e3438;
-  --input-code-color: #d0d0e8;
-  --input-loader-overlay: rgba(255, 255, 255, .5);
-  --color-error: #E8457F;
-  --border-error: 1px solid var(--color-error);
+    --input-color: var(--color-dark-title);
+    --input-border: 1px solid #2e3438;
+    --input-code-color: #d0d0e8;
+    --input-loader-overlay: rgba(255, 255, 255, .5);
+    --color-error: #E8457F;
+    --border-error: 1px solid var(--color-error);
 
-  --button-background-secondary: #EAFBF0;
-  --button-background-secondary-active: #e6fceb;
-  --button-color-main: #fff;
-  --button-color-secondary: var(--color-dark-title);
-  --button-default-fill: #fff;
+    --button-background-secondary: #EAFBF0;
+    --button-background-secondary-active: #e6fceb;
+    --button-color-main: #fff;
+    --button-color-secondary: var(--color-dark-title);
+    --button-default-fill: #fff;
 
-  --color-back-secondary: #F0F2F5;
-  --color-back-light-icon: #8686b3;
-  --color-back-light-icon-secondary: #767ead;
+    --color-back-secondary: #F0F2F5;
+    --color-back-light-icon: #8686b3;
+    --color-back-light-icon-secondary: #767ead;
 
-  --color-scrollbar-thumb: var(--color-dark-title);
-  --color-scrollbar-track: #f0fff4;
+    --color-scrollbar-thumb: var(--color-dark-title);
+    --color-scrollbar-track: #f0fff4;
 
-  --chart-orange: rgba(255, 159, 64);
-  --chart-aqua: rgb(75, 192, 192);
-  --chart-green: #33C767;
-  --chart-red: rgba(255, 99, 132);
-  --chart-blue: rgba(54, 162, 235);
-  --chart-yellow: rgba(255, 206, 86);
-  --chart-purple: rgba(153, 102, 255);
+    --chart-orange: rgba(255, 159, 64);
+    --chart-aqua: rgb(75, 192, 192);
+    --chart-green: #33C767;
+    --chart-red: rgba(255, 99, 132);
+    --chart-blue: rgba(54, 162, 235);
+    --chart-yellow: rgba(255, 206, 86);
+    --chart-purple: rgba(153, 102, 255);
+
+    --color-title: #fffffe;
+    --color-text: #acb9c9;
+    --color-light: #767f8a;
+
+    --bg-color: #23272A;
+
+    --bg-color-blocks: #272c2f;
+    --bg-color-blocks-sec: #2a2f33;
+
+    --bg-color-els: #2e3438;
+    --bg-color-els-sec: #343a3f;
+    --bg-color-els-sec-scroll: #3d4449;
 
 }

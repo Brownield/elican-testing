@@ -1,9 +1,24 @@
-const { ipcRenderer } = require('electron')
+const {ipcRenderer} = require('electron')
 
-ipcRenderer.on('debug-console-event', (event, line) => {
+ipcRenderer.on('debug-console-event', (event, data) => {
 
-  let p = document.createElement("p")
-  p.innerText = String(line).trim()
+	let div = document.createElement("div")
+	const {type, text} = data
 
-  document.getElementById("debug").prepend(p)
+	switch (type) {
+		case "log": {
+			div.innerHTML = `<p class="debug_log"> ${String(text).trim()}</p>`;
+			break
+		}
+		case "warn": {
+			div.innerHTML = `<p class="debug_warn"> ${String(text).trim()}</p>`;
+			break
+		}
+		case "error": {
+			div.innerHTML = `<p class="debug_error"> ${String(text).trim()}</p>`;
+			break
+		}
+	}
+
+	document.getElementById("debug").prepend(div)
 })
