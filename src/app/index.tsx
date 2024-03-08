@@ -8,7 +8,6 @@ import { Routing } from './routes';
 const { ipcRenderer } = window.require('electron');
 
 export const App = () => {
-  const setUpdate = useEvent(set_update_info);
   const setCommon = useEvent(set_common);
 
   useEffect(() => {
