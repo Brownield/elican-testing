@@ -63,7 +63,7 @@ function createMainWindow() {
 	}
 
 	window.removeMenu()
-
+	window.webContents.openDevTools()
 	// Open the DevTools.
 	if (isDev) {
 		window.webContents.openDevTools()
