@@ -12,9 +12,6 @@ export const App = () => {
   const setCommon = useEvent(set_common);
 
   useEffect(() => {
-    ipcRenderer.on('set-update-state', (_event: any, data: any) => {
-      setUpdate(data);
-    });
 
     ipcRenderer.on('log-event', (_: any, data: any, type: string) => {
       if (type === 'log') console.log(data);
